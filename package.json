@@ -1,0 +1,14 @@
+{
+  "name": "link-shortener-service",
+  "version": "0.1.0",
+  "description": "A tiny URL shortener API — demo project for Tasker's repo-native workflow",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

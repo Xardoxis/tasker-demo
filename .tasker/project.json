@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "Link Shortener Service",
+  "prefix": "LSS",
+  "next_short_id": 14,
+  "sections": [
+    { "id": "backlog",  "name": "Backlog",  "order": 10 },
+    { "id": "planning", "name": "Planning", "order": 20 },
+    { "id": "build",    "name": "Build",    "order": 30 },
+    { "id": "test",     "name": "Test",     "order": 40 },
+    { "id": "ship",     "name": "Ship",     "order": 50 }
+  ],
+  "groups": [
+    { "id": "future-features", "name": "Future features", "section": "backlog", "order": 10 },
+    { "id": "endpoints",       "name": "Endpoints",       "section": "build",   "order": 10 }
+  ],
+  "flows": {
+    "LSS-1": "Core API Pipeline"
+  }
+}
