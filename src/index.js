@@ -13,7 +13,12 @@ app.post('/shorten', (req, res) => {
   res.json({ code, short: `/${code}` })
 })
 
-// LSS-4: redirect endpoint — not implemented yet.
+// LSS-4: redirect endpoint
+app.get('/:code', (req, res) => {
+  const url = resolve(req.params.code)
+  if (!url) return res.status(404).json({ error: 'unknown code' })
+  res.redirect(302, url)
+})
 
 const port = process.env.PORT ?? 3000
 app.listen(port, () => console.log(`link-shortener listening on :${port}`))

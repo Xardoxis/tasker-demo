@@ -1,7 +1,7 @@
 ---
 id: LSS-3
 title: Implement shorten endpoint
-status: in_progress
+status: done
 priority: high
 section: build
 group: endpoints
@@ -13,8 +13,8 @@ output: POST /shorten returning a short code
 milestones:
   - { text: "Validate input URL", done: true }
   - { text: "Generate short code", done: true }
-  - { text: "Persist mapping", done: false }
-  - { text: "Return JSON response", done: false }
+  - { text: "Persist mapping", done: true }
+  - { text: "Return JSON response", done: true }
 ---
 
 `POST /shorten { url }` -> `{ code, short }`. See `src/index.js`.
