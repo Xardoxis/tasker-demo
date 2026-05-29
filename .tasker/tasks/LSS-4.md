@@ -1,7 +1,7 @@
 ---
 id: LSS-4
 title: Implement redirect endpoint
-status: pending
+status: done
 priority: high
 section: build
 group: endpoints
